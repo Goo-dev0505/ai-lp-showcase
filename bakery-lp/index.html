@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUGI TO ASA | 町の朝に焼きたてを届けるベーカリー</title>
+  <meta name="description" content="MUGI TO ASAは地方の商店街にある小さなベーカリー。食パン、カンパーニュ、クロワッサンを毎朝焼き上げ、取り置き予約にも対応します。">
+  <meta property="og:title" content="MUGI TO ASA">
+  <meta property="og:description" content="町の朝に焼きたてを届ける、小さなベーカリー。">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="MUGI TO ASA">
+      <span class="brand-mark">M</span>
+      <span>MUGI TO ASA</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="メニューを開く" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="メインメニュー">
+      <a href="#lineup">パン</a>
+      <a href="#schedule">焼き上がり</a>
+      <a href="#story">お店のこと</a>
+      <a href="#access">アクセス</a>
+      <a class="nav-order" href="#reserve">取り置き予約</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Local Bakery / Harumachi Street</p>
+        <h1>町の朝に、<br>焼きたてを。</h1>
+        <p class="hero-copy">毎朝6時から、国産小麦の食パンと季節のパンを焼いています。通勤前に、週末の朝食に、家族の食卓に。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#reserve">取り置きする</a>
+          <a class="button button-light" href="#lineup">今日のパンを見る</a>
+        </div>
+      </div>
+      <aside class="today-board" aria-label="本日の焼き上がり">
+        <p>Today</p>
+        <dl>
+          <div><dt>6:30</dt><dd>角食パン</dd></div>
+          <div><dt>8:00</dt><dd>クロワッサン</dd></div>
+          <div><dt>11:30</dt><dd>季節の惣菜パン</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="ticker" aria-hidden="true">
+      <div>
+        <span>SHOKUPAN</span><span>CROISSANT</span><span>CAMPAGNE</span><span>COFFEE</span>
+        <span>SHOKUPAN</span><span>CROISSANT</span><span>CAMPAGNE</span><span>COFFEE</span>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <p class="section-label reveal">Fresh Every Morning</p>
+      <div class="intro-copy reveal delay-1">
+        <h2>古い商店街の角で、毎日食べたいパンを焼く。</h2>
+        <p>観光地の特別なパンではなく、町の暮らしに自然に入るパン。MUGI TO ASAは、食パン、カンパーニュ、クロワッサンを中心に、朝の焼き上がりに合わせて少しずつ店頭に並べます。</p>
+      </div>
+    </section>
+
+    <section class="section lineup" id="lineup">
+      <div class="section-head reveal">
+        <p class="section-label">Lineup</p>
+        <h2>まず食べてほしい、3つの定番。</h2>
+      </div>
+      <div class="signature-panel reveal delay-1">
+        <figure>
+          <img src="assets/images/mugi-signature.png" alt="食パン、カンパーニュ、クロワッサンが並ぶテーブル">
+        </figure>
+        <div class="signature-copy">
+          <p class="eyebrow">Signature Set</p>
+          <h3>朝の定番セット</h3>
+          <p>角食パン、カンパーニュ、クロワッサンをひとつずつ。初めての方にも、お土産にも選びやすい組み合わせです。</p>
+          <strong>1,280円</strong>
+        </div>
+      </div>
+      <div class="bread-grid">
+        <article class="bread-card reveal">
+          <span>01</span>
+          <h3>角食パン</h3>
+          <p>しっとり、軽く、耳まで甘い。毎朝6時30分に焼き上がります。</p>
+          <em>1斤 420円</em>
+        </article>
+        <article class="bread-card reveal delay-1">
+          <span>02</span>
+          <h3>カンパーニュ</h3>
+          <p>国産小麦と自家製酵母。薄く切って朝食にも、スープにも。</p>
+          <em>1/2個 540円</em>
+        </article>
+        <article class="bread-card reveal delay-2">
+          <span>03</span>
+          <h3>クロワッサン</h3>
+          <p>バターの香りと軽い層。焼き上がり直後は数に限りがあります。</p>
+          <em>1個 260円</em>
+        </article>
+      </div>
+    </section>
+
+    <section class="wide-section schedule" id="schedule">
+      <div class="section-head reveal">
+        <p class="section-label">Bake Schedule</p>
+        <h2>焼き上がりの時間</h2>
+      </div>
+      <div class="schedule-list reveal delay-1">
+        <div><time>6:30</time><strong>角食パン</strong><span>朝食用の取り置きは前日18時まで</span></div>
+        <div><time>8:00</time><strong>クロワッサン</strong><span>焼きたては午前中がおすすめ</span></div>
+        <div><time>10:00</time><strong>カンパーニュ</strong><span>ハーフサイズもご用意</span></div>
+        <div><time>11:30</time><strong>季節の惣菜パン</strong><span>地元野菜を使った週替わり</span></div>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="story-image reveal" aria-hidden="true"></div>
+      <div class="story-copy reveal delay-1">
+        <p class="section-label">Story</p>
+        <h2>小さく焼いて、近くの人にちゃんと届ける。</h2>
+        <p>たくさん作って遠くへ届けるより、近くの人がその日のうちに食べきれる量を焼く。そんな考えで、棚いっぱいに並べるよりも、焼き上がりごとに香りが変わる店を目指しています。</p>
+        <dl class="story-stats">
+          <div><dt>6:00</dt><dd>Open</dd></div>
+          <div><dt>24</dt><dd>Seats not required</dd></div>
+          <div><dt>4</dt><dd>Days a week</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section access" id="access">
+      <div class="section-head reveal">
+        <p class="section-label">Access</p>
+        <h2>春町商店街、東口から徒歩5分。</h2>
+      </div>
+      <div class="access-grid">
+        <div class="map-card reveal" aria-label="簡易地図">
+          <span class="station">春町駅 東口</span>
+          <span class="street"></span>
+          <span class="shop">MUGI TO ASA</span>
+        </div>
+        <div class="info-card reveal delay-1">
+          <dl>
+            <div><dt>住所</dt><dd>春町市朝日2-8-12</dd></div>
+            <div><dt>営業時間</dt><dd>6:00-15:00 / 売り切れ次第終了</dd></div>
+            <div><dt>定休日</dt><dd>月曜・火曜・第3日曜</dd></div>
+            <div><dt>駐車場</dt><dd>店舗裏に2台</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserve" id="reserve">
+      <div class="reserve-copy reveal">
+        <p class="section-label">Reserve</p>
+        <h2>売り切れる前に、パンを取り置き。</h2>
+        <p>前日18時までの送信で、翌朝の取り置きができます。受け取り時間とパンの種類を選んでください。</p>
+      </div>
+      <form class="reserve-form reveal delay-1" id="reserveForm">
+        <label>
+          <span>お名前</span>
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label>
+          <span>メールアドレス</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label>
+          <span>取り置きしたいパン</span>
+          <select name="bread">
+            <option>朝の定番セット</option>
+            <option>角食パン</option>
+            <option>カンパーニュ</option>
+            <option>クロワッサン</option>
+          </select>
+        </label>
+        <label>
+          <span>受け取り時間</span>
+          <select name="pickup">
+            <option>7:00-8:00</option>
+            <option>8:00-10:00</option>
+            <option>10:00-12:00</option>
+            <option>12:00-14:00</option>
+          </select>
+        </label>
+        <button class="button button-primary" type="submit" id="submitButton">取り置きを送信</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>MUGI TO ASA</p>
+    <span>Fictional bakery landing page.</span>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

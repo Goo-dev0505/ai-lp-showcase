@@ -1,0 +1,31 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Logs / temp
+*.log
+.cache/
+tmp/
+
+# 古い作業用ファイル（公開レポには含めない）
+/assets/
+/docs/
+
+# ルート直下の検証スクリーンショット
+/publish/
+
+# personal-gym-lp に残る旧作業アセット（LP本体では未使用）
+/personal-gym-lp/assets/images/hero-posthuman.png
+/personal-gym-lp/assets/images/work-*.png
+/personal-gym-lp/publish/.gitignore
+/personal-gym-lp/publish/README.md
+/personal-gym-lp/publish/assets/
+/personal-gym-lp/publish/index.html
+/personal-gym-lp/publish/komorebi-mobile-full.png
+/personal-gym-lp/publish/komorebi-mobile-program.png
+/personal-gym-lp/publish/komorebi-mobile-reserve.png
